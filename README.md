@@ -40,6 +40,22 @@ Open http://localhost:5173
 - TailwindCSS
 - Lucide React (icons)
 
+## Documentation
+
+- [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md) — Inventario real del repo hoy (baseline auditable)
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Principios de Deterministic Trust + tesis "Void = SKU"
+- [`docs/GAPS.md`](docs/GAPS.md) — Lo que NO existe aún (el Void del propio producto)
+
+## Roadmap (5 Sprints → Unicornio)
+
+Workflows ejecutables en [`.devin/workflows/`](.devin/workflows/):
+
+1. **Void Marketplace** — Void → Revenue Loop (pricing + pagos)
+2. **Trust Ledger as a Service** — Audit trail firmado + badge embebible
+3. **Reconciliation Engine** — Trial Balance + Fail-Closed verdicts
+4. **Autonomous Void Hunter** — Monitoreo 24/7 + Void Decay
+5. **Trust Network Effects** — Benchmarks + marketplace + Trust Graph
+
 ## Architecture
 
 Part of the **Deterministic Trust Architecture** blueprint:
